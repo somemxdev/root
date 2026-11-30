@@ -1,8 +1,216 @@
 {
   "Status": 0,
   "Error": null,
-  "TotalResults": 29,
+  "TotalResults": 39,
   "Articles": [
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Www.df.cl"
+      },
+      "Author": "Belén Vásquez",
+      "Title": "Dólar al alza: qué diferencia el momento actual del 2022 y por qué, por ahora, no es necesaria una intervención del Banco Central",
+      "Description": "Los fundamentos que explican el incremento de la divisa norteamericana son claros, de acuerdo con los analistas, y el propio ente emisor ha dicho que el mercado está funcionando correctamente: hace cuatro años hubo dificultades en la formación de precios y ho…",
+      "Url": "https://www.df.cl/senal-df/factor-economico/dolar-al-alza-que-diferencia-el-momento-actual-del-2022-y-por-que-por",
+      "UrlToImage": "https://www.df.cl/noticias/site/artic/20261127/imag/foto_0000000120261127200103/20261128Dlares1copia.jpg",
+      "PublishedAt": "2026-11-27T23:04:02Z",
+      "Content": "Sea directa o verbal, con la escalada del precio del dólar, que al cierre de esta edición oscilaba en torno a $1.035, múltiples voces han salido a pedir una intervención cambiaria por parte del Banco… [+7030 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Nacion.com"
+      },
+      "Author": "Gustavo Ortega Campos",
+      "Title": "Tipo de cambio sigue en picada. Dólar se ubica por debajo de los ¢444 y nuevo mínimo histórico",
+      "Description": "El precio del dólar registró un nuevo mínimo histórico este viernes en el Mercado de Monedas Extranjeras del Banco Central",
+      "Url": "https://www.nacion.com/economia/tipo-de-cambio-sigue-en-picada-dolar-se-ubica-por/2OSX5XAYVZBLTHMCMIY6DDECXI/story/",
+      "UrlToImage": "https://www.nacion.com/resizer/v2/6JRBC5E3RFHRTNHZ422XIC7VNA.jpg?width=1200&height=900&smart=true&auth=e55d46aecdb86382b90718c13812ca8a2be7d447fb89ff4610b255179582c3da",
+      "PublishedAt": "2026-11-27T19:20:10Z",
+      "Content": "El tipo de cambio del colón frente al dólar volvió a marcar un nuevo mínimo histórico. Este viernes continuó por debajo de los ¢444 en el Mercado de Monedas Extranjeras (Monex), pero más bajo que al … [+194 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Diariobitcoin.com"
+      },
+      "Author": "Canuto",
+      "Title": "Banco central de Argentina habría pedido desalentar operaciones entre USDT y dólar MEP",
+      "Description": "El BCRA habría recomendado informalmente a algunas billeteras y plataformas cripto desalentar operaciones que conectan USDT con el dólar MEP. Ejecutivos del sector dijeron que las transacciones continuaron, mientras el precio de la stablecoin superaba en 5,8%…",
+      "Url": "https://www.diariobitcoin.com/argentina/banco-central-de-argentina-habria-pedido-desalentar-operaciones-entre-usdt-y-dolar-mep/",
+      "UrlToImage": "https://diariobitcoin.b-cdn.net/wp-content/uploads/2026/11/canuto-imagine-1795801261.jpg",
+      "PublishedAt": "2026-11-27T17:43:34Z",
+      "Content": "Por Canuto   El BCRA habría recomendado informalmente a algunas billeteras y plataformas cripto desalentar operaciones que conectan USDT con el dólar MEP. Ejecutivos del sector dijeron que las transa… [+9312 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Ander Ahuad Bayona",
+      "Title": "Peso se aprecia con regreso de la liquidez tras Día de Acción de Gracias: ¿Cuánto gana al dólar?",
+      "Description": "La volatilidad en el sector de la inteligencia artificial y las diferencias entre las políticas monetarias de la Fed y Banxico han presionado al peso mexicano en las últimas sesiones.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/27/peso-dolar-tipo-de-cambio-precio-hoy-27-de-noviembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/WA6C2USFE5BOZPSRHLFPDQZGGQ.png?smart=true&auth=7a1c7affa154e5319a884a994cfc03270199c1a3af70536d9b59056f5ff8a7ee&width=1440&height=810",
+      "PublishedAt": "2026-11-27T16:09:07Z",
+      "Content": "El peso mexicano se aprecia ante el dólar en la última sesión de la semana gracias a un mayor apetito por activos de riesgo, como las monedas emergentes, y un ajuste tras el regreso gradual de la liq… [+1554 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Bolsamania.com"
+      },
+      "Author": "Bolsamanía",
+      "Title": "El dominio del dólar en el mercado de stablecoins pone a prueba el futuro digital del euro",
+      "Description": "El mercado de las stablecoins supera ya los 300.000 millones de dólares, pero mantiene una clara hegemonía del dólar estadounidense, que concentra cerca del 90% de la capitalización junto a USDT y USDC. Frente a este dominio, el euro apenas alcanza los 500 mi…",
+      "Url": "https://www.bolsamania.com/noticias/criptodivisas/dominio-dolar-mercado-stablecoins-pone-a-prueba-futuro-digital-euro--24310524.html",
+      "UrlToImage": "https://img6.s3wfg.com/web/img/images_uploaded/7/6/euro_stablecoin.jpg",
+      "PublishedAt": "2026-11-27T12:31:04Z",
+      "Content": "El mercado de las stablecoins supera ya los 300.000 millones de dólares, pero mantiene una clara hegemonía del dólar estadounidense, que concentra cerca del 90% de la capitalización junto a USDT y US… [+2531 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Ander Ahuad Bayona",
+      "Title": "Al peso ‘se le atora’ el pavo en Día de Acción de Gracias: ¿Cuánto pierde ante el dólar HOY?",
+      "Description": "El número de operaciones en los mercados disminuyó por el feriado del Día de Acción de Gracias en Estados Unidos.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/26/peso-dolar-tipo-de-cambio-precio-hoy-26-de-noviembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/SDX2CKRA4NHSHL3C4JNA27V5MI.png?smart=true&auth=dc567cd3bb03462b2ec7a2e3c7bf2fb5d1f8bbcdd65e3b0614a4dca7d31a6f0a&width=1440&height=810",
+      "PublishedAt": "2026-11-26T17:17:40Z",
+      "Content": "El peso mexicano se deprecia ante el dólar de una jornada de bajo movimiento por el feriado del Día de Acción de Gracias en Wall Street este jueves 26 de noviembre. \r\nLa moneda mexicana aún es afecta… [+1619 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Www.df.cl"
+      },
+      "Author": "Analía Ortega",
+      "Title": "Corbo sobre posible intervención del Banco Central frente a alza del dólar: “No es necesario, lo que tiene que hacer es preocuparse de que los mercados estén funcionando bien”",
+      "Description": "El expresidente del Banco Central respaldó los criterios del instituto emisor y señaló que “esa es la política que ha tenido por muchos años y le ha permitido absorber muy bien los shocks externos”",
+      "Url": "https://www.df.cl/economia-y-politica/macro/corbo-sobre-posible-intervencion-del-banco-central-frente-a-alza-del-dolar",
+      "UrlToImage": "https://www.df.cl/noticias/site/artic/20261126/imag/foto_0000000120261126114829/images1.jpg",
+      "PublishedAt": "2026-11-26T16:00:05Z",
+      "Content": "El expresidente del Banco Central, Vittorio Corbo, se refirió a los dichos de la actual presidenta del instituto emisor, Rossana Costa, respecto a los posibles cursos de acción ante el alza del dólar… [+2843 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Latercera.com"
+      },
+      "Author": "Carlos Alonso",
+      "Title": "¿Momento de intervenir el dólar?: informe calcula que para que el Banco Central actúe, la divisa debe superar los $1.110",
+      "Description": "De acuerdo a un análisis de Jorge Hermann, de Hermann Consultores, la última vez que el instituto emisor intervino en el mercado cambiario con el tipo de cambio sobredepreciado fue a mediados de julio de 2022. “En los días previos a esa intervención, el TCR d…",
+      "Url": "https://www.latercera.com/pulso/noticia/momento-de-intervenir-el-dolar-informe-calcula-que-para-que-el-banco-central-actue-la-divisa-debe-superar-los-1110/",
+      "UrlToImage": "https://www.latercera.com/resizer/v2/ZO6VE7OA5RGQLJM5TP3X732TGE.jpg?auth=92b269469eef3115db180ea04f9e33aab956e15a36219efd2c34d6b81f2ad007&height=900&width=1600&focal=2681%2C1314",
+      "PublishedAt": "2026-11-26T15:03:16Z",
+      "Content": "A media mañana el dólar se cotizaba a $1.035 en Chile, lo que se traduce en una caída de $2,20 respecto al cierre de este miércoles. Y dado que el valor está rondando los máximos históricos se empezó… [+2955 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Www.df.cl"
+      },
+      "Author": "Rodolfo Carrasco",
+      "Title": "Quiroz reconoce \"un problema\" por fuerte alza del dólar, pero reafirma que una eventual decisión de intervenir o no en el mercado corresponde al Banco Central",
+      "Description": "\"Esto que está ocurriendo confirma nuestro énfasis en la prudencia fiscal”, dijo el titular de Hacienda, y agregó que “no estamos administrando el país suponiendo que todas las cosas van a ser siempre con el precio del cobre por allá arriba”.",
+      "Url": "https://www.df.cl/economia-y-politica/politica/quiroz-reconoce-un-problema-por-fuerte-alza-del-dolar-pero-reafirma-que",
+      "UrlToImage": "https://www.df.cl/noticias/site/artic/20261125/imag/foto_0000001120261125133416.jpg",
+      "PublishedAt": "2026-11-25T18:04:07Z",
+      "Content": "La Moneda reconoció que le preocupa y que está monitoreando el alza del precio del dólar, que en esta jornada nuevamente escaló sobre los $1.040, mientras que Hacienda sostuvo que cualquier intervenc… [+2251 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Www.df.cl"
+      },
+      "Author": "Rodolfo Carrasco",
+      "Title": "La Moneda reconoce preocupación por alza del dólar y Hacienda sostiene que eventual decisión de intervenir corresponde al Banco Central",
+      "Description": "El ministro de Hacienda, Jorge Quiroz, indicó que “esto que está ocurriendo confirma nuestro énfasis en la prudencia fiscal” y que “no estamos administrando el país suponiendo que todas las cosas van a ser siempre con el precio del cobre por allá arriba”.",
+      "Url": "https://www.df.cl/economia-y-politica/politica/la-moneda-reconoce-preocupacion-por-alza-del-dolar-y-hacienda-sostiene-que",
+      "UrlToImage": "https://www.df.cl/noticias/site/artic/20261125/imag/foto_0000001120261125133416.jpg",
+      "PublishedAt": "2026-11-25T17:46:44Z",
+      "Content": "La Moneda reconoció que le preocupa y que está monitoreando el alza del precio del dólar, que en esta jornada nuevamente escaló sobre los $1.030, mientras que Hacienda sostuvo que cualquier intervenc… [+2233 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Valeria López",
+      "Title": "Peso amplía su caída y alcanza su peor nivel en 19 meses: ¿Cuánto se hunde ante el dólar HOY?",
+      "Description": "El precio del dólar se ubica en 20.26 pesos por billete verde en ventanillas bancarias, según Banamex.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/25/peso-dolar-tipo-de-cambio-hoy-25-de-noviembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/RCQWQHLWGJA6JB2FPDBFVO7DZI.jpg?smart=true&auth=3917cadbb27f144c1ced6a47a10fafbe1f1bbbfe84d6319ca0813ccda2ab9ab1&width=1440&height=810",
+      "PublishedAt": "2026-11-25T15:56:44Z",
+      "Content": "El peso mexicano arrancó la sesión ampliando sus pérdidas frente al dólar por sexta jornada consecutiva, lo que la ha llevado a operar en su nivel más alto desde mediados de abril del 2025, como resu… [+1885 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Actualidad-rt.com"
+      },
+      "Author": "RT en Español , RT en Español",
+      "Title": "Dan a conocer qué moneda latinoamericana es la más depreciada frente al dólar",
+      "Description": "Se trata de la mayor desvalorización frente a la divisa estadounidense en el mundo, de acuerdo con Bloomberg.",
+      "Url": "https://actualidad-rt.com/actualidad/639683-moneda-latinoamericana-cerrando-ano-depreciada-dolar",
+      "UrlToImage": "https://mf.b37mrtl.ru/actualidad/public_images/2026.11/article/6b06e2e3e9ff71588e063114.jpg",
+      "PublishedAt": "2026-11-25T15:37:54Z",
+      "Content": "El boliviano registra una depreciación del 41,53 % frente al dólar en lo que va de año, erigiéndose en la moneda más golpeada frente a la divisa estadounidense en el mundo, según reportó Bloomberg el… [+1198 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Www.df.cl"
+      },
+      "Author": "Rossana Lucero",
+      "Title": "Costa aborda escalada del dólar y reafirma criterio del Banco Central para intervenir el mercado cambiario",
+      "Description": "La presidenta del Banco Central afirmó que no ven problemas en el funcionamiento de los mercados. “El tipo de cambio se ha estado moviendo con sus fundamentos”, dijo este miércoles.",
+      "Url": "https://www.df.cl/economia-y-politica/macro/costa-aborda-escalada-del-dolar-y-reafirma-criterio-del-banco-central-para",
+      "UrlToImage": "https://www.df.cl/noticias/site/artic/20261125/imag/foto_0000000520261125103557/Aton_1209677.jpg",
+      "PublishedAt": "2026-11-25T13:39:32Z",
+      "Content": "Paños fríos puso esta mañana de miércoles la presidenta del Banco Central, Rosanna Costa, ante el alza del dólar en el mercado local, que ya lo tiene instalado sobre los $ 1.000. El tipo de cambio, e… [+4823 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Latercera.com"
+      },
+      "Author": "David Nogales",
+      "Title": "Dólar a $ 1.000: Banco Central descarta intervención y afirma que el tipo de cambio “se ha estado está moviendo con sus fundamentos”",
+      "Description": "La presidenta del instituto emisor, Rosanna Costa, dijo que el rol del tipo de cambio es absorber shocks como la fuerte caída del cobre, el alza internacional de la divisa y la debilidad de la economía local.",
+      "Url": "https://www.latercera.com/pulso/noticia/banco-central-dolar-1000-descarta-intervencion-se-mueve-con-sus-fundamentos/",
+      "UrlToImage": "https://www.latercera.com/resizer/v2/HI3CGBFBNFAGNHXG6ISM4HFXCE.jpg?auth=7d291b4b02369e736133c312d7c43babe5fb836b086c7dfd3238c703830bfa06&height=900&width=1600&smart=true",
+      "PublishedAt": "2026-11-25T11:37:20Z",
+      "Content": "La presidenta del Banco Central, Rosanna Costa, puso paños fríos al reciente rally alcista del dólar que lo empujó por sobre el umbral de los $ 1.000, muy cerca de máximos históricos, lo que es un fa… [+2827 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Diario EL PAIS Uruguay"
+      },
+      "Author": "Melissa Hernández",
+      "Title": "El dólar en Uruguay tuvo una leve baja y hubo fuerte demanda por deuda en moneda local del gobierno y de CIEMSI",
+      "Description": "El billete verde se negoció en promedio en $ 40,697, mientras que el valor de cierre se mantuvo estable respecto al de la jornada anterior.",
+      "Url": "https://www.elpais.com.uy/negocios/finanzas/el-dolar-en-uruguay-tuvo-una-leve-baja-y-hubo-fuerte-demanda-por-deuda-en-moneda-local-del-gobierno-y-de-ciemsi",
+      "UrlToImage": "https://imgs.elpais.com.uy/dims4/default/8211472/2147483647/strip/false/crop/1875x1250+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fel-pais-uruguay-production-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2F7e%2Ff0106e5a4edfb98137b8d076743b%2Fdolar-americano-y-pes-11671165.jpg",
+      "PublishedAt": "2026-11-25T06:05:00Z",
+      "Content": "El dólar en Uruguay bajó levemente ayer, 0,06%, y se negoció en promedio en $ 40,697. El billete verde cotizó entre $ 40,65 y $ 40,71 para finalizar en $40,70. El valor de cierre quedó estable con re… [+4141 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Valeria López",
+      "Title": "Peso amanece con pérdidas por alta inflación en México: ¿Cuánto cae ante el dólar HOY 24 de noviembre?",
+      "Description": "La moneda mexicana inicia la jornada operando con pérdidas frente al dólar, mientras los participantes del mercado asimilan una lectura de inflación en México.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/24/peso-dolar-tipo-de-cambio-precio-hoy-24-de-noviembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/5UFI5WIPDNGM7NJ4TU6LGVHLLI.jpg?smart=true&auth=51af1b76c0ea0d4bdf902e242b0bcc6aae96a2b8f86f00fec10d57fbdb47a00d&width=1440&height=810",
+      "PublishedAt": "2026-11-24T17:46:50Z",
+      "Content": "El peso mexicano inicia la jornada operando con pérdidas frente al dólar, mientras los participantes del mercado asimilan una lectura de inflación en México que se mantiene elevada. \r\nLas cifras de B… [+1609 chars]"
+    },
     {
       "Source": {
         "Id": "la-nacion",
@@ -184,201 +392,6 @@
       "UrlToImage": "https://imgs.elpais.com.uy/dims4/default/3bb62b2/2147483647/strip/true/crop/1200x750+0+0/resize/1200x750!/format/webp/quality/90/?url=https%3A%2F%2Fel-pais-uruguay-production-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2Fee%2F0d22045a4626971877c7fa1f2931%2Fdolares.jpg",
       "PublishedAt": "2026-11-11T06:05:00Z",
       "Content": "El dólaren Uruguaysubió ayer 0,22%, y se negoció en promedio en $ 40,519. Además, hubo fuerte avidez de los inversores por deuda del gobierno en moneda local. En la jornada, la moneda estadounidense … [+2028 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Redacción",
-      "Title": "Inflación en EU y declaraciones de la Fed ‘dan baje’ al peso: ¿Cuánto pierde con el dólar?",
-      "Description": "El mercado ya da por descontado que la Fed subirá su tasa en diciembre, lo que llevará el diferencial con la tasa del Banxico a solo 200 puntos base.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/10/peso-dolar-tipo-de-cambio-precio-hoy-10-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/QJYONFCSFJE7XCACLC37ISQCMQ.png?smart=true&auth=890dc2c7897df32d1c5d33efbead2ce534e01a53476f3552a4b6f31ad60a576b&width=1200&height=630",
-      "PublishedAt": "2026-11-10T16:22:11Z",
-      "Content": "El peso mexicano se deprecia ante el dólar después de que la publicación del dato de inflación en Estados Unidos subió casi a 100 por ciento la probabilidad de aumento a la tasa de la Fed en diciembr… [+1724 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Diariobitcoin.com"
-      },
-      "Author": "Canuto",
-      "Title": "Capitalización de USDT pierde USD $6.600 millones en dos meses, pero la moneda no pierde paridad con el dólar",
-      "Description": "La capitalización de USDT retrocedió unos USD $6.600 millones en 60 días y su oferta registró la mayor caída semanal reportada para 2026. La stablecoin se mantuvo cerca de USD $1 durante el período, mientras la última atestación citada de Tether mostraba un e…",
-      "Url": "https://www.diariobitcoin.com/criptomonedas/capitalizacion-de-usdt-pierde-usd-6-600-millones-en-dos-meses-pero-la-moneda-no-pierde-paridad-con-el-dolar/",
-      "UrlToImage": "https://diariobitcoin.b-cdn.net/wp-content/uploads/2026/11/canuto-imagine-1794322145.jpg",
-      "PublishedAt": "2026-11-10T14:59:14Z",
-      "Content": "Por Canuto   La capitalización de USDT retrocedió unos USD $6.600 millones en 60 días y su oferta registró la mayor caída semanal reportada para 2026. La stablecoin se mantuvo cerca de USD $1 durante… [+7497 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "Peso ‘rebota’ ante el dólar en el cierre de la semana: ¿En cuánto está el tipo de cambio HOY?",
-      "Description": "El consenso del mercado era que la Junta de Gobierno no iba a hacer movimientos a la tasa de interés en la reunión del 5 de noviembre.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/06/peso-dolar-tipo-de-cambio-precio-hoy-6-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/LKAVSJJXMFEE3PA36Q353EK3CU.png?smart=true&auth=d1628e081ade47d4903aeb4788d5ab337eeaa4503c020d954162b6eff5434710&width=1200&height=630",
-      "PublishedAt": "2026-11-06T16:21:57Z",
-      "Content": "El peso mexicano retoma las ganancias ante el dólar este viernes 6 de noviembre después del sorprendente recorte del Banco de México a la tasa de interés. \r\nUn factor de riesgo de presiones al alza p… [+1510 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "No le ‘duró el gusto’ al peso: Pierde 14 centavos ante el dólar y espera decisión del Banxico",
-      "Description": "El Banxico decide hoy sobre su tasa de interés. El mercado espera que no haya cambios, mientras que en Estados Unidos se espera un incremento en diciembre.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/05/peso-dolar-tipo-de-cambio-precio-hoy-5-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/JAJLXYKDSVHCHONOPBEBWZK2SQ.png?smart=true&auth=ab5e87cbecc0ff478ca65e153ace7e251e1ddfe64fe1b41b17c826b2e5cacd84&width=1200&height=630",
-      "PublishedAt": "2026-11-05T16:35:58Z",
-      "Content": "La euforia por la victoria de los demócratas en las elecciones se acabó para el peso mexicano, que pierde más de 10 centavos ante el dólar en la sesión de este jueves 5 de noviembre.\r\nEn el mercado l… [+1745 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Nacion.com"
-      },
-      "Author": "Luis Enrique Brenes",
-      "Title": "Banco Central compra cifra histórica de divisas en 2026 para evitar mayor caída del dólar",
-      "Description": "El Banco Central mantiene una participación activa con la compra de dólares para estabilización cambiaria desde febrero",
-      "Url": "https://www.nacion.com/economia/banco-central-compra-cifra-historica-de-divisas-en/NR6K4RZGHVDHBNHHZO2NLPYWXU/story/",
-      "UrlToImage": "https://www.nacion.com/resizer/v2/LOMHF7SEERFCNIHAOOPUHIOOFY.JPG?smart=true&auth=113143df20cd048e5afdd385041932697b43152090ff23362d27fdec2299fd81&width=1440",
-      "PublishedAt": "2026-11-05T08:15:00Z",
-      "Content": "El Banco Central de Costa Rica (BCCR) adquirió durante este año un monto récord de dólares, en operaciones de estabilización cambiaria en el Mercado de Monedas Extranjeras (Monex), en medio de una fu… [+5477 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "Peso ‘hace leña’ de derrota de Trump en elecciones en EU: ¿Cuánto gana al dólar HOY?",
-      "Description": "Las monedas de mercados emergentes se benefician de la perspectiva de un 'Gobierno dividido' en EU en el que Trump y os demócratas chocarán constantemente durante los próximos dos años.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/04/peso-dolar-tipo-de-cambio-hoy-precio-4-de-noviembre-de-2027/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/QKHSSH4UPVCCXBUUXVCKUP67WM.png?smart=true&auth=62663f734c541e906d4e7065ea8d27175fd6d4c7a09df1b8a051d33e6f403d2d&width=1200&height=630",
-      "PublishedAt": "2026-11-04T16:39:58Z",
-      "Content": "El dólar se debilita en los mercados después de la victoria de los demócratas en las elecciones en Estados Unidos que les dio el control de la Cámara de Representantes y el Senado. \r\nLas históricas v… [+1745 chars]"
-    },
-    {
-      "Source": {
-        "Id": "la-nacion",
-        "Name": "La Nacion"
-      },
-      "Author": "Javier Blanco",
-      "Title": "Por el dólar demandado, el Banco Central vuelve a pausar la compra de reservas",
-      "Description": "Por primera vez en el año exhibe un saldo de intervenciones nulo tras las dos primeras ruedas cambiaria de un mes",
-      "Url": "https://www.lanacion.com.ar/economia/por-el-dolar-demandado-el-banco-central-vuelve-a-pausar-la-compra-de-reservas-nid03112026/",
-      "UrlToImage": "https://www.lanacion.com.ar/resizer/v2/el-banco-central-corrido-del-mercado-por-segundo-BAEHBYGDPVFVND2B2GLJLY6NPQ?auth=355a48e39968cc073f689e9d48c90419b6a0b34d3a7fe169e0ab4b8d1455271b&width=1200&height=800&quality=70&smart=true",
-      "PublishedAt": "2026-11-03T20:41:11Z",
-      "Content": "El Banco Central (BCRA) informó esta tarde que en la jornada de hoy no intervino en el mercado de cambios. De esta manera, repitió una estrategia a la que recurrió en cinco de las últimas siete rueda… [+3729 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": null,
-      "Title": "‘La Llorona’ se lleva al dólar: Tipo de cambio baja a las 18.53 unidades en Día de Muertos",
-      "Description": "El tipo de cambio ya está a nada de cruzar al terreno de las 18 unidades en ventanillas bancarias.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/02/peso-dolar-tipo-de-cambio-precio-hoy-2-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/CMI53MHNTVGMLMHMNTH4K64GEA.png?smart=true&auth=fe8d5304ab9e4f1852b5ae5889e6906771045b925dfc6e6b0288fc6d0b91f29d&width=1200&height=630",
-      "PublishedAt": "2026-11-02T16:49:05Z",
-      "Content": "Es feriado por el Día de Muertos en México, pero el peso mexicano gana al dólar en las operaciones electrónicas en una jornada caracterizada por un bajo nivel operativo ante la ausencia de negociacio… [+1515 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "‘Calaverita’ para el peso: Gana 3 centavos ante el dólar por posible aumento en tasas de la Fed",
-      "Description": "Las presiones al alza para el tipo de cambio se deben a que continúan deshaciéndose posturas de carry trade ante la expectativa de incrementos adicionales.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/10/30/peso-dolar-tipo-de-cambio-hoy-30-de-octubre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/VRSG7GHRKJEL3K7GLVZJL2ONDA.jpg?smart=true&auth=cc14b6a8365077e5789184ff2f665a4635dc4c1d49fd4b66694176d15996859e&width=1200&height=630",
-      "PublishedAt": "2026-10-30T16:39:44Z",
-      "Content": "El peso mexicano inició la jornada con ganancias marginales frente al dólar; sin embargo, las presiones para el tipo de cambio se mantienen, ya que el mercado espera otro incremento a los tipos de in… [+1837 chars]"
-    },
-    {
-      "Source": {
-        "Id": "la-nacion",
-        "Name": "La Nacion"
-      },
-      "Author": "Javier Blanco",
-      "Title": "Con un dólar más demandado, el Banco Central pausa la compra de reservas",
-      "Description": "Por primera vez desde que puso en marcha el plan de acumulación, la entidad monetaria no intervino sobre el mercado.",
-      "Url": "https://www.lanacion.com.ar/economia/con-un-dolar-mas-demandado-el-banco-central-pausa-la-compra-de-reservas-nid28102026/",
-      "UrlToImage": "https://www.lanacion.com.ar/resizer/v2/el-banco-central-lleva-tres-dias-sin-comprar-YYLXRLK4JJANVJG2J3YYMSX3XA.JPG?auth=58299417fc45a89e337cc5133fbca779d3369591e24a656a0f80574fe29f2ad0&width=1200&height=800&quality=70&smart=true",
-      "PublishedAt": "2026-10-28T20:47:02Z",
-      "Content": "En un contexto en el que el dólar se mantiene demandado, el Banco Central (BCRA) se abstuvo de comprar reservas en el mercado cambiario local por tercer día consecutivo, algo inédito desde que comenz… [+4732 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "Peso, a la espera de la decisión de la tasa de interés de la Fed: ¿Cuánto gana al dólar?",
-      "Description": "El peso chileno es la moneda más apreciada de la jornada de este jueves 28 de octubre.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/10/28/peso-dolar-tipo-de-cambio-precio-hoy-28-de-octubre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/JVXPQYCPVFDT5IFSMOG3LJVUGE.png?smart=true&auth=b4b5097fae85f9b77a764974057967cf912c0599a111f5e70c4a0cd52c78e015&width=1200&height=630",
-      "PublishedAt": "2026-10-28T16:52:32Z",
-      "Content": "El peso mexicano cede terreno frente al dólar este jueves 28 de octubre mientras la atención principal del mercado es la decisión de política monetaria de la Fed. \r\nSe prevé que el Comité Federal de … [+1609 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Latercera.com"
-      },
-      "Author": "Emiliano Carrizo",
-      "Title": "El dólar extiende su caída luego de la señal del Banco Central sobre la tasa de interés y se aleja de los $1.000",
-      "Description": "La moneda de Estados Unidos en Chile buscaba anotar tres jornadas consecutivas a la baja.",
-      "Url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-28-de-octubre-de-2026/",
-      "UrlToImage": "https://www.latercera.com/resizer/v2/NFUJ7WAVQJEMNEYSTRRXUVGSCM.jpg?auth=b0930c653749467820f9f95b292fc2a286b142cc7bd549ab2b047390642ddbf0&height=630&width=1200&smart=true",
-      "PublishedAt": "2026-10-28T12:36:18Z",
-      "Content": "El dólar comenzó la semana casi tocando los $1.000 y en nuevos máximos de más de un año. Sin embargo, con el correr de los días, el tipo de cambio en Chile revirtió su tendencia. \r\nAl inicio de la jo… [+1977 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Www.df.cl"
-      },
-      "Author": "Benjamín Pescio",
-      "Title": "Dólar abre a la baja y pierde los $ 980 tras mensaje del Banco Central que aumenta expectativa en el mercado de una posible alza de tasas",
-      "Description": "Las tasas swap nominales veían saltos de hasta 7,5 puntos, mientras los operadores descuentan por completo que a más tardar en enero de 2027 el Central ya habrá anunciado una subida de 25 puntos.",
-      "Url": "https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-weuae",
-      "UrlToImage": "https://www.df.cl/noticias/site/artic/20261028/imag/foto_0000000820261028081632/406231520.jpg",
-      "PublishedAt": "2026-10-28T11:46:27Z",
-      "Content": "El dólar abrió a la baja este miércoles, tras la postura más restrictiva que hicieron ver los consejeros del Banco Central de Chile en su última reunión de política monetaria, y a horas de que la Res… [+1906 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "‘Pesadilla en la calle’ del tipo de cambio: Peso pierde sus ganancias del lunes ante el dólar",
-      "Description": "El mercado prevé que la Reserva Federal no hará cambios a la tasa de interés en su reunión que comenzó este martes 27 de octubre.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/10/27/peso-dolar-tipo-de-cambio-hoy-27-de-octubre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/N7SRKB2FSZHP5ANW6QWADHLNYA.png?smart=true&auth=eb7abab6e46296c0094434bb1cb4fc0b53254172bbaede102e3f662b8ea75f68&width=1200&height=630",
-      "PublishedAt": "2026-10-27T16:49:28Z",
-      "Content": "El peso mexicano pierde todas las ganancias que acumuló el lunes ante el dólar, en medio de un mayor fortalecimiento del dólar previó a la nueva decisión de política monetaria de la Reserva Federal. … [+1742 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "Peso ‘exorciza’ las pérdidas ante el dólar: ¿Cuánto gana este lunes 26 de octubre?",
-      "Description": "Pocas monedas se aprecian hoy ante el dólar. Junto con el peso, las únicas que ganan terreno son el shekel israelí y el rublo ruso.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/10/26/peso-dolar-tipo-de-cambio-precio-hoy-26-de-octubre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/IK22IBT5V5GBRDFNL7VQT4BHY4.png?smart=true&auth=9e2b52f89ddf3ecac6cbed0da453feac409da229da60a8c8a2fc3f11f062ce67&width=1200&height=630",
-      "PublishedAt": "2026-10-26T18:29:59Z",
-      "Content": "El peso mexicano inicia la última semana de octubre con ganancias ante el dólar, mientras que en mercados internacionales la reeleción de Lula da Silva tiró la Bolsa de Brasil.\r\nLa Bolsa de Sao Paulo… [+1649 chars]"
     }
   ]
 }
