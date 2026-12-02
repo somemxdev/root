@@ -1,8 +1,47 @@
 {
   "Status": 0,
   "Error": null,
-  "TotalResults": 39,
+  "TotalResults": 41,
   "Articles": [
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Diario EL PAIS Uruguay"
+      },
+      "Author": "Fabián Tiscornia",
+      "Title": "El dólar en Uruguay tuvo el mayor aumento mensual desde marzo y Oddone defendió la libre flotación de la moneda",
+      "Description": "Ayer, último día de operativa de noviembre, la moneda estadounidense alcanzó a $ 40,784, el precio máximo desde junio, con el “efecto Brasil” que sigue marcando la tónica alcista.",
+      "Url": "https://www.elpais.com.uy/negocios/finanzas/el-dolar-en-uruguay-tuvo-el-mayor-aumento-mensual-desde-marzo-y-oddone-defendio-la-libre-flotacion-de-la-moneda",
+      "UrlToImage": "https://imgs.elpais.com.uy/dims4/default/f239ec5/2147483647/strip/false/crop/837x679+0+0/resize/1200x973!/quality/90/?url=https%3A%2F%2Fel-pais-uruguay-production-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F28%2Fc0c6c1324a12853de839efdf7405%2Fpizarra-dolar-noviembre.jpg",
+      "PublishedAt": "2026-12-01T06:05:00Z",
+      "Content": "El dólar en Uruguay aumentó en noviembre, en la mayor suba mensual desde marzo (cuando había aumentado 5,41% y había sido la mayor para un mes en seis años) y ayer alcanzó a $ 40,784, el precio máxim… [+5517 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Ander Ahuad Bayona",
+      "Title": "‘Le mueven el piso’ al peso: Recorta pérdidas ante el dólar este 30 de noviembre",
+      "Description": "Gabriela Siller, directora de Análisis Económico de Banco Base, dijo que el principal factor que fortalece al dólar es la debilidad del euro.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/30/peso-dolar-tipo-de-cambio-precio-hoy-30-de-noviembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/MTYOAH2LIVBN7NUWHPWQKDHLAE.png?smart=true&auth=9b50030c58f8a4d7ef578a6b23a31e787c7a2e25b9413400f640c765058d26d2&width=1440&height=810",
+      "PublishedAt": "2026-11-30T16:25:41Z",
+      "Content": "El peso mexicano se deprecia ligeramente ante el dólar en la última sesión de noviembre, aunque en el inicio de las actividades llegó a perder hasta 12 centavos. \r\nDe acuerdo con datos de Bloomberg, … [+1642 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Tribuna.com.mx"
+      },
+      "Author": "Redacción TRIBUNA",
+      "Title": "¿Cuál es el precio del DÓLAR en México HOY 30 de noviembre?",
+      "Description": "Consulta el precio del dólar en México HOY lunes 30 de noviembre de 2026; revisa el tipo de cambio actual en Banxico, DOF, SAT y ventanillas de bancos mexicanos",
+      "Url": "https://tribuna.com.mx/politica-y-economia/2026/11/30/precio-del-dolar-en-mexico-hoy-lunes-30-de-noviembre-asi-amanecio-el-tipo-de-cambio_730056/",
+      "UrlToImage": "https://tribuna-media.s3.mx-central-1.amazonaws.com/uploads/2026/11/precio-dolar-30nov.webp",
+      "PublishedAt": "2026-11-30T14:06:03Z",
+      "Content": "Ciudad de México.- Este lunes 30 de noviembre de 2026 el precio del dólar en México registra un avance frente al peso mexicano (MXN), ubicando el tipo de cambio actual en 19.6890 pesos por unidad est… [+4858 chars]"
+    },
     {
       "Source": {
         "Id": null,
@@ -353,45 +392,6 @@
       "UrlToImage": "https://www.lanacion.com.ar/resizer/v2/la-banda-cambiaria-de-diciembre-se-actualizo-a-LQOD7XIRLVADRISTB7ISQEM63A.jpg?auth=72904e726a602679752d243bdc43ccb63c7cb0d9885eba15b02ca5de6a0fdad6&width=1200&height=800&quality=70&smart=true",
       "PublishedAt": "2026-11-13T15:10:16Z",
       "Content": "Ayer se publicó el Índice de Precios al Consumidor (IPC) de octubre: fue 2,2%, por encima de las expectativas del mercado. Este dato impacta directamente en el régimen de bandas cambiarias, dado que … [+4283 chars]"
-    },
-    {
-      "Source": {
-        "Id": "la-nacion",
-        "Name": "La Nacion"
-      },
-      "Author": "Javier Blanco",
-      "Title": "El Banco Central aprovechó un dólar ofrecido para comprar US$29 millones",
-      "Description": "El billete cerró con una baja a nivel mayorista de $1,50 en una jornada de menor actividad por un feriado en Estados Unidos.",
-      "Url": "https://www.lanacion.com.ar/economia/el-banco-central-aprovecho-un-dolar-ofrecido-para-comprar-us29-millones-nid11112026/",
-      "UrlToImage": "https://www.lanacion.com.ar/resizer/v2/tras-largas-jornadas-de-inactividad-el-dolar-se-CYISRLMWXBCMBCEC4Z766GAOLU.jpg?auth=9dff9040bbf7d61ad0bc62ac229d598407a7b9db6da0ffb1929b7230212017ae&width=1200&height=800&quality=70&smart=true",
-      "PublishedAt": "2026-11-11T20:31:22Z",
-      "Content": "El Banco Central (BCRA) aprovechó la tendencia vendedora que mostró el dólar durante toda la rueda, tras tres jornadas sin operaciones, para comprar US$29 millones y reforzar sus otra vez necesitadas… [+2835 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": null,
-      "Title": "Tipo de cambio HOY: Peso pierde ante el dólar por probable aumento a tasa de la Fed en diciembre",
-      "Description": "El diferencial de tasas entre México y EU está en un mínimo de 225 puntos, que puede caer todavía más si la Fed incrementa el costo del dinero en diciembre.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/11/peso-dolar-tipo-de-cambio-precio-hoy-11-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/MDPJKPS2ABAEBCCKBB6BPT5TLY.png?smart=true&auth=69a6d30a515a2d69d52ef61bfc3de1c7a6cf0547b3e93a8708f4f1c4f513a218&width=1200&height=630",
-      "PublishedAt": "2026-11-11T15:18:49Z",
-      "Content": "El peso mexicano extiende sus pérdidas ante el dólar este miércoles 11 de noviembre por el aumento de la probabilidad de un aumento a la tasa de la Fed en la reunión de diciembre. \r\nSi la Reserva Fed… [+1677 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Diario EL PAIS Uruguay"
-      },
-      "Author": "Lautaro Brum",
-      "Title": "El dólar en Uruguay sube y llega a los $ 40,50, mientras la demanda por deuda del gobierno en moneda local triplicó la oferta",
-      "Description": "El dólar mantuvo su tendencia al alza en Uruguay, mientras que el gobierno concretó una nueva emisión de deuda en moneda local y el riesgo país volvió a retroceder, hasta ubicarse en 71 puntos básicos.",
-      "Url": "https://www.elpais.com.uy/negocios/noticias/el-dolar-en-uruguay-sube-y-llega-a-los-40-50-mientras-la-demanda-por-deuda-del-gobierno-en-moneda-local-triplico-la-oferta",
-      "UrlToImage": "https://imgs.elpais.com.uy/dims4/default/3bb62b2/2147483647/strip/true/crop/1200x750+0+0/resize/1200x750!/format/webp/quality/90/?url=https%3A%2F%2Fel-pais-uruguay-production-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2Fee%2F0d22045a4626971877c7fa1f2931%2Fdolares.jpg",
-      "PublishedAt": "2026-11-11T06:05:00Z",
-      "Content": "El dólaren Uruguaysubió ayer 0,22%, y se negoció en promedio en $ 40,519. Además, hubo fuerte avidez de los inversores por deuda del gobierno en moneda local. En la jornada, la moneda estadounidense … [+2028 chars]"
     }
   ]
 }

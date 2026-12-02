@@ -6,6 +6,45 @@
     {
       "Source": {
         "Id": null,
+        "Name": "Antaranews.com"
+      },
+      "Author": "Bayu Saputra Uyu Liman",
+      "Title": "Bank Indonesia vows to intervene as rupiah nears 18,400 per US dollar",
+      "Description": "Bank Indonesia (BI) reaffirmed its commitment to maintaining an active market presence, using various intervention instruments to safeguard the rupiah as the ...",
+      "Url": "https://en.antaranews.com/news/446667/bank-indonesia-vows-to-intervene-as-rupiah-nears-18400-per-us-dollar",
+      "UrlToImage": "https://cdn.antaranews.com/cache/1200x800/2026/12/01/1637693c-4fd2-4928-ba70-122827779bf7.jpeg",
+      "PublishedAt": "2026-12-01T13:48:17Z",
+      "Content": "Jakarta (ANTARA) - Bank Indonesia (BI) reaffirmed its commitment to maintaining an active market presence, using various intervention instruments to safeguard the rupiah as the currency neared 18,400… [+2035 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "OilPrice.com"
+      },
+      "Author": "Tsvetana Paraskova",
+      "Title": "India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners",
+      "Description": "The Reserve Bank of India (RBI) has asked Indian state-owned refiners to resume buying half of their U.S. dollar needs on the foreign exchange market, instead of relying on a special dollar supply window that the central bank of the world’s third-largest crud…",
+      "Url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Central-Bank-Rolls-Back-Special-Dollar-Support-for-Oil-Refiners.html",
+      "UrlToImage": "https://d32r1sh890xpii.cloudfront.net/news/1200x900/2026-12-01_jtd5bznqjd.jpg",
+      "PublishedAt": "2026-12-01T11:15:00Z",
+      "Content": "Trump has urged Putin to…\r\nChevron, ExxonMobil and European oil…\r\nSet us as your preferred Google source\r\nBy Tsvetana Paraskova - Dec 01, 2026, 5:15 AM CSTThe Reserve Bank of India (RBI) has asked In… [+2171 chars]"
+    },
+    {
+      "Source": {
+        "Id": "fox-news",
+        "Name": "Fox News"
+      },
+      "Author": "Amanda Macias",
+      "Title": "Washington spent $1.37 for every dollar it brought in. Here’s where the money went",
+      "Description": "Federal spending hit nearly $7.4 trillion in fiscal 2026, leaving a $2 trillion deficit as Social Security, Medicare and interest costs climb.",
+      "Url": "https://www.foxnews.com/politics/washington-spent-1-37-every-dollar-brought-money-went",
+      "UrlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/capitol-dome-statue.png",
+      "PublishedAt": "2026-11-30T02:50:28Z",
+      "Content": "Voters made affordability a defining issue in Novembers midterm elections, but Washingtons biggest bills kept growing. The federal government spent nearly $7.4 trillion in fiscal 2026 while collectin… [+3056 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
         "Name": "Naturalnews.com"
       },
       "Author": "Willow Tohi",
@@ -184,45 +223,6 @@
       "UrlToImage": "https://www.newsbtc.com/wp-content/uploads/2024/05/cropped-favicon-2.png",
       "PublishedAt": "2026-11-03T02:00:00Z",
       "Content": "TL;DR\r\n<ul><li>The vehicle-export payment partnership was announced October 29.</li><li>Eligible buyers can use USDT or USDC among supported methods.</li><li>Triple-A handles conversion and settlemen… [+3767 chars]"
-    },
-    {
-      "Source": {
-        "Id": "business-insider",
-        "Name": "Business Insider"
-      },
-      "Author": "Ashley Archambault",
-      "Title": "I finished my holiday shopping in October. I saved money by shopping at Dollar Tree, thrift stores, and on clearance racks.",
-      "Description": "Holiday shopping usually takes over my December. This year, I finished in October so I can enjoy more time with my family.",
-      "Url": "https://www.businessinsider.com/finished-christmas-holiday-shopping-early-shop-all-year-budget-tips-2026-11#article",
-      "UrlToImage": "https://i.insider.com/6ae364fff48fadd1d8881d8a?width=1200&format=jpeg",
-      "PublishedAt": "2026-11-01T10:16:01Z",
-      "Content": "The author, shown shopping at Dollar Tree, has been stashing away inexpensive holiday gifts throughout the year.Courtesy of Ashley Archambault.\r\n<ul><li>Every December, I spend more than I expect to … [+4149 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "pymnts.com"
-      },
-      "Author": "PYMNTS",
-      "Title": "Deutsche Bank Warns AI Stock Selloff Threatens Dollar Safe-Haven Status",
-      "Description": "The current artificial intelligence (AI)-driven market correction could impact the dollar’s status as a haven asset, Deutsche Bank’s global head of FX strategy, George Saravelos, said in a Friday (Oct. 30) note to clients, Bloomberg reported. This view is sup…",
-      "Url": "https://www.pymnts.com/economy/2026/deutsche-bank-warns-ai-stock-selloff-threatens-dollar-safe-haven-status/",
-      "UrlToImage": "https://www.pymnts.com/wp-content/uploads/2026/10/AI-banking-return-on-investments.jpeg",
-      "PublishedAt": "2026-10-30T16:43:00Z",
-      "Content": "The current artificial intelligence (AI)-driven market correction could impact the dollars status as a haven asset, Deutsche Banks global head of FX strategy, George Saravelos, said in a Friday (Oct.… [+2271 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Rt-english.com"
-      },
-      "Author": "RT",
-      "Title": "World’s largest crypto exchange investigates suspected multibillion-dollar hack",
-      "Description": "Binance is investigating a potential security breach after researchers flagged billions of dollars in suspicious transfers Read Full Article at RT.com",
-      "Url": "https://rt-english.com/news/648102-binance-possible-hack-probe/",
-      "UrlToImage": "https://mf.b37mrtl.ru/files/static.en/article/breaking.jpg",
-      "PublishedAt": "2026-10-29T22:30:10Z",
-      "Content": "The world’s largest cryptocurrency exchange, Binance, has launched an investigation into a possible cyberattack after billions of dollars in digital assets were reportedly transferred from wallets li… [+700 chars]"
     }
   ]
 }
