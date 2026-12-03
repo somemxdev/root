@@ -1,8 +1,34 @@
 {
   "Status": 0,
   "Error": null,
-  "TotalResults": 41,
+  "TotalResults": 43,
   "Articles": [
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Tribuna.com.mx"
+      },
+      "Author": "Redacción TRIBUNA",
+      "Title": "Precio del dólar en México hoy miércoles 2 de diciembre: Tipo de cambio actual",
+      "Description": "El dólar registra un retroceso este miércoles 2 de diciembre y cotiza en 19.6094 pesos; consulta el tipo de cambio y los precios de compra y venta en bancos",
+      "Url": "https://tribuna.com.mx/politica-y-economia/2026/12/02/precio-del-dolar-en-mexico-hoy-miercoles-2-de-diciembre-tipo-de-cambio-actual_730741/",
+      "UrlToImage": "https://media.tribuna.com.mx/uploads/2026/12/dolar-2dic.webp",
+      "PublishedAt": "2026-12-02T13:38:04Z",
+      "Content": "Ciudad de México.- El precio del dólar en México registra un retroceso de 0.23 por ciento durante las primeras operaciones de este miércoles 2 de diciembre de 2026, al ubicarse en 19.6094 pesos mexic… [+4926 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Ander Ahuad Bayona",
+      "Title": "Tipo de cambio inicia diciembre ‘congelado’: Este es la cotización peso-dólar HOY",
+      "Description": "La fortaleza del dólar y las expectativas de nuevas alzas en las tasas de interés de la Reserva Federal mantienen bajo presión al peso mexicano.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/12/01/peso-dolar-tipo-de-cambio-precio-hoy-1-de-diciembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/5UP5BE7TWBEMDKVKNIYPFCQYIQ.png?smart=true&auth=a88a2609f18d6b6c8ebdf62160bfdf638a9a192657b6ccbb5471ae3496768121&width=1440&height=810",
+      "PublishedAt": "2026-12-01T16:30:54Z",
+      "Content": "El peso mexicano abre el primer día de diciembre prácticamente sin cambios frente al dólar, tras moderar las presiones recientes mientras los inversionistas mantienen la atención en los datos económi… [+1600 chars]"
+    },
     {
       "Source": {
         "Id": null,
@@ -366,32 +392,6 @@
       "UrlToImage": "https://www.nacion.com/resizer/v2/W46TIM7BZBCN7HOK6EHXVQVXNY.jpg?smart=true&auth=d82e72c2acc3a472ea29f693c1b8240a2a1d47732f0fb94b3bb72d031c02c0e1&width=1440",
       "PublishedAt": "2026-11-13T19:44:33Z",
       "Content": "El tipo de cambio del dólar respecto al colón alcanzó un nuevo mínimo histórico este viernes 13 de noviembre en el Mercado de Monedas Extranjeras (Monex). Su cotización se acerca a los ¢445. \r\nEl pre… [+1487 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "Tipo de cambio HOY: Peso ‘ya quiere puente’ y gana al dólar",
-      "Description": "El dólar se acerca poco a poco a venderse en el nivel de los 18 pesos en bancos. Este es el reporte del viernes 13 de noviembre.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/13/peso-dolar-tipo-de-cambio-precio-hoy-13-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/4HWF4JPSTNEZ5MVXKZFDZIAV7I.png?smart=true&auth=fd9ec7eed442e41f9de8dfd83c844521d44b298dbfac39d034735b017f544737&width=1200&height=630",
-      "PublishedAt": "2026-11-13T17:08:28Z",
-      "Content": "El peso mexicano se aprecia ante el dólar este viernes 13 de noviembre, después de que las cifras de inflación al productor en EU se ubicaron ligeramente por debajo de las expectativas del mercado.\r\n… [+1660 chars]"
-    },
-    {
-      "Source": {
-        "Id": "la-nacion",
-        "Name": "La Nacion"
-      },
-      "Author": "Agustina Parise",
-      "Title": "A cuánto puede llegar el dólar en diciembre sin intervención del Banco Central a partir de la actualización de la banda cambiaria",
-      "Description": "El BCRA ajustó un 2,2% los límites del margen de flotación del tipo de cambio oficial para el próximo mes, según el último dato del IPC",
-      "Url": "https://www.lanacion.com.ar/economia/a-cuanto-puede-llegar-el-dolar-en-diciembre-sin-intervencion-del-banco-central-a-partir-de-la-nid13112026/",
-      "UrlToImage": "https://www.lanacion.com.ar/resizer/v2/la-banda-cambiaria-de-diciembre-se-actualizo-a-LQOD7XIRLVADRISTB7ISQEM63A.jpg?auth=72904e726a602679752d243bdc43ccb63c7cb0d9885eba15b02ca5de6a0fdad6&width=1200&height=800&quality=70&smart=true",
-      "PublishedAt": "2026-11-13T15:10:16Z",
-      "Content": "Ayer se publicó el Índice de Precios al Consumidor (IPC) de octubre: fue 2,2%, por encima de las expectativas del mercado. Este dato impacta directamente en el régimen de bandas cambiarias, dado que … [+4283 chars]"
     }
   ]
 }
