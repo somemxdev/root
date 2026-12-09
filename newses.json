@@ -1,8 +1,138 @@
 {
   "Status": 0,
   "Error": null,
-  "TotalResults": 43,
+  "TotalResults": 47,
   "Articles": [
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Tribuna.com.mx"
+      },
+      "Author": "Redacción TRIBUNA",
+      "Title": "Precio del dólar en México HOY 8 de diciembre: Tipo de cambio y cotización en bancos",
+      "Description": "El dólar cotiza en 19.8905 pesos este martes 8 de diciembre de 2026; consulta el tipo de cambio, cuánto cuesta en bancos y las referencias oficiales en México",
+      "Url": "https://tribuna.com.mx/politica-y-economia/2026/12/08/precio-del-dolar-en-mexico-hoy-8-de-diciembre-tipo-de-cambio-y-cotizacion-en-bancos_732341/",
+      "UrlToImage": "https://media.tribuna.com.mx/uploads/2026/12/precio-dolar-8dic.webp",
+      "PublishedAt": "2026-12-08T13:31:56Z",
+      "Content": "Consulta el precio del dólar, actualizado todos los días \r\nCiudad de México.- El precio del dólar estadounidense (USD) en México registra un avance este martes 8 de diciembre de2026, pues el tipo de … [+4811 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Valeria López",
+      "Title": "¿Cuánto gana el peso al dólar HOY 7 de diciembre? Tipo de cambio arranca con avances",
+      "Description": "El dólar pierde terreno frente al peso mexicano tras la publicación de débiles datos de empleo en EU y ante la expectativa de un aumento de la tasa de interés de la Fed.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/12/07/peso-dolar-tipo-de-cambio-hoy-7-de-diciembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/LDBCLB43RFBPDBSGL5JQZLPZOY.png?smart=true&auth=ac026c4b84a783317bc79bbcfef7e4aece2de8c58af959474f0c87f5607c25da&width=1440&height=810",
+      "PublishedAt": "2026-12-07T16:30:11Z",
+      "Content": "El peso mexicano arranca la primera semana completa de diciembre,mientras que el mercado se prepara para la decisión de política monetaria de la Reserva Federal. \r\nSerá el próximo miércoles 9 de dici… [+1364 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Tribuna.com.mx"
+      },
+      "Author": "Redacción TRIBUNA",
+      "Title": "¿Cuál es el precio del DÓLAR en México HOY 7 de diciembre de 2026? Así amanece el peso mexicano",
+      "Description": "El dólar cotiza en 19.7901 pesos MXN este lunes 7 de diciembre y registra un avance de 0.18 por ciento; consulta el tipo de cambio y los precios en bancos de México",
+      "Url": "https://tribuna.com.mx/politica-y-economia/2026/12/07/cual-es-el-precio-del-dolar-en-mexico-hoy-7-de-diciembre-de-2026-asi-amanece-el-peso-mexicano_732035/",
+      "UrlToImage": "https://media.tribuna.com.mx/uploads/2026/12/dolar-peso-7dic.webp",
+      "PublishedAt": "2026-12-07T13:20:29Z",
+      "Content": "Consulta el precio del dólar, actualizado todos los días \r\nCiudad de México.- El precio del dólar en México registra un avance durante las primeras operaciones de este lunes 7 de diciembre de 2026, p… [+4983 chars]"
+    },
+    {
+      "Source": {
+        "Id": "la-nacion",
+        "Name": "La Nacion"
+      },
+      "Author": "Agustín Maza",
+      "Title": "Medido al dólar financiero, el peso sufrió en 30 días su mayor caída desde la corrida electoral de 2025",
+      "Description": "El contado con liquidación subió 6,3% y encabezó el ranking de rendimientos del mes según GMA Capital; la moneda argentina fue la más castigada de la región.",
+      "Url": "https://www.lanacion.com.ar/economia/medido-al-dolar-financiero-el-peso-sufrio-en-30-dias-su-mayor-caida-desde-la-corrida-electoral-de-nid06122026/",
+      "UrlToImage": "https://www.lanacion.com.ar/resizer/v2/entre-fines-de-septiembre-y-el-comienzo-de-VKVJHFR3M5BZZFG4NABPFAC4O4.jpg?auth=fb8f808ddbcb2152992edc67391f610c9537b7c812d3b09feabf9b1ec1e7a5f3&width=1200&height=675&quality=70&smart=true",
+      "PublishedAt": "2026-12-06T23:29:55Z",
+      "Content": "En noviembre, el dólar financiero le ganó a la inflación y rindió más que el plazo fijo UVA y las letras del Tesoro a tasa fija. Medido al contado con liquidación (CCL), el peso argentino sufrió su m… [+6125 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Tribuna.com.mx"
+      },
+      "Author": "Redacción TRIBUNA",
+      "Title": "Precio del DÓLAR en México HOY domingo 6 de diciembre: Tipo de cambio actual",
+      "Description": "El dólar cierra el fin de semana en 19.7673 pesos, con alza de 0.52 por ciento; consulta el precio de HOY domingo 6 de diciembre en bancos, Banxico, DOF y SAT",
+      "Url": "https://tribuna.com.mx/politica-y-economia/2026/12/06/precio-del-dolar-en-mexico-hoy-domingo-6-de-diciembre-tipo-de-cambio-actual_731842/",
+      "UrlToImage": "https://media.tribuna.com.mx/uploads/2026/12/precio_dolar-hoy6dic.webp",
+      "PublishedAt": "2026-12-06T14:18:54Z",
+      "Content": "Consulta el precio del dólar, actualizado todos los días \r\nCiudad de México.- Este domingo 6 de diciembre de 2026 el precio del dólar estadounidense (USD) presenta un avance, pues el tipo de cambio s… [+2903 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Nacion.com"
+      },
+      "Author": "Luis Enrique Brenes",
+      "Title": "Tipo de cambio del dólar cierra a la baja en semana de mínimos históricos en Monex",
+      "Description": "El precio del dólar bajó en comparación con el cierre de la semana anterior",
+      "Url": "https://www.nacion.com/economia/tipo-de-cambio-del-dolar-cierra-a-la-baja-en/BIL2P6JYRJFLBHKTKFWG7AHAHM/story/",
+      "UrlToImage": "https://www.nacion.com/resizer/v2/RZHZ6FN6OJEDFDI7YON2UU4TWM.jpg?width=1200&height=900&smart=true&auth=9082bce4019e4aef55510298d95dcce31df7e5c07cd4b499470d4ab88fd73528",
+      "PublishedAt": "2026-12-05T20:45:40Z",
+      "Content": "El tipo de cambio del dólar respecto al colón cerró a la baja este 4 de diciembre frente al viernes anterior, en una semana marcada por mínimos históricos en el Mercado de Monedas Extranjeras (Monex)… [+3785 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Tribuna.com.mx"
+      },
+      "Author": "Redacción TRIBUNA",
+      "Title": "Precio del DÓLAR en México HOY viernes 4 de diciembre de 2026: Tipo de cambio actual",
+      "Description": "Aquí en TRIBUNA te compartimos la información actualizada sobre el precio del dólar en México HOY viernes 4 de diciembre de 2026; aquí los datos autorizados",
+      "Url": "https://tribuna.com.mx/politica-y-economia/2026/12/04/precio-del-dolar-en-mexico-hoy-viernes-4-de-diciembre-de-2026-tipo-de-cambio-actual_731386/",
+      "UrlToImage": "https://media.tribuna.com.mx/uploads/2026/12/dolar-4dic.webp",
+      "PublishedAt": "2026-12-04T15:40:25Z",
+      "Content": "Ciudad de México.- Este viernes 4 de diciembre de 2026 el precio del dólar presenta un avance frente al peso mexicano (MXN), pues el tipo de cambio se ubica en 19.7837 pesos por dólar a las 8:08 hora… [+2815 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Ander Ahuad Bayona",
+      "Title": "Dale, dale, peso: Abre con caída de más de 10 centavos ante el dólar",
+      "Description": "La aversión al riesgo regresó a los mercados después de un reporte de la Agencia de Seguridad Nacional de EU que advierte sobre ciberataques.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/12/03/peso-dolar-tipo-de-cambio-precio-hoy-3-de-diciembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/4ZKITMSPVFEJ5GP4HGTUV52H5Y.png?smart=true&auth=2be34f7d29802efcec43012eb673fb92f4965c8a39f723040fe63014cd78a65d&width=1440&height=810",
+      "PublishedAt": "2026-12-03T16:44:05Z",
+      "Content": "El peso mexicano se deprecia marginalmente ante el dólar, en una jornada marcada por una mayor aversión al riesgo en los mercados globales, luego de de un informe del gobierno de Estados Unidos sobre… [+1899 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Bloomberg Kelsey Butler",
+      "Title": "Debilidad del peso mexicano ante el dólar se debe principalmente a decisiones de Banxico: Macquarie",
+      "Description": "Las decisiones de Banxico sobre la tasa de interés han influido en la depreciación del peso mexicano.",
+      "Url": "https://www.elfinanciero.com.mx/economia/2026/12/02/debilidad-del-peso-mexicano-ante-el-dolar-se-debe-principalmente-a-decisiones-de-banxico-macquarie/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/VLYVXHU72JGIPAQ3X6IUQAVYKM.jpeg?smart=true&auth=267cc4c5100ab3c65b3208ebb478085576cb095825f71367f95909d9bc77304b&width=1440&height=810",
+      "PublishedAt": "2026-12-03T02:37:14Z",
+      "Content": "La reciente depreciación del peso mexicano ante el dólar\r\n se puede atribuir principalmente a la decisión del Banco de México (Banxico)\r\n de recortar las tasas en momentos en que la Reserva Federal\r\n… [+1680 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "El Financiero"
+      },
+      "Author": "Ander Ahuad Bayona",
+      "Title": "Peso mexicano ‘se luce’ ante el dólar: Es la moneda que más gana en el mundo este miércoles",
+      "Description": "El tipo de cambio baja a 19.58 pesos por dólar este miércoles 2 de diciembre, mientras los inversionistas evalúan el futuro de las tasas de interés de la Fed.",
+      "Url": "https://www.elfinanciero.com.mx/mercados/2026/12/02/peso-dolar-tipo-de-cambio-precio-hoy-2-de-diciembre-de-2026/",
+      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/WA6C2USFE5BOZPSRHLFPDQZGGQ.png?smart=true&auth=7a1c7affa154e5319a884a994cfc03270199c1a3af70536d9b59056f5ff8a7ee&width=1440&height=810",
+      "PublishedAt": "2026-12-02T17:37:24Z",
+      "Content": "El peso mexicano gana al dólar en la sesión de este miércoles 2 de diciembre. De hecho, es la divisa más apreciada entre los principales cruces. \r\nLa moneda mexicana se beneficia de un entorno de cau… [+1757 chars]"
+    },
     {
       "Source": {
         "Id": null,
@@ -262,136 +392,6 @@
       "UrlToImage": "https://imgs.elpais.com.uy/dims4/default/8211472/2147483647/strip/false/crop/1875x1250+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fel-pais-uruguay-production-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2F7e%2Ff0106e5a4edfb98137b8d076743b%2Fdolar-americano-y-pes-11671165.jpg",
       "PublishedAt": "2026-11-25T06:05:00Z",
       "Content": "El dólar en Uruguay bajó levemente ayer, 0,06%, y se negoció en promedio en $ 40,697. El billete verde cotizó entre $ 40,65 y $ 40,71 para finalizar en $40,70. El valor de cierre quedó estable con re… [+4141 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Valeria López",
-      "Title": "Peso amanece con pérdidas por alta inflación en México: ¿Cuánto cae ante el dólar HOY 24 de noviembre?",
-      "Description": "La moneda mexicana inicia la jornada operando con pérdidas frente al dólar, mientras los participantes del mercado asimilan una lectura de inflación en México.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/24/peso-dolar-tipo-de-cambio-precio-hoy-24-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/5UFI5WIPDNGM7NJ4TU6LGVHLLI.jpg?smart=true&auth=51af1b76c0ea0d4bdf902e242b0bcc6aae96a2b8f86f00fec10d57fbdb47a00d&width=1440&height=810",
-      "PublishedAt": "2026-11-24T17:46:50Z",
-      "Content": "El peso mexicano inicia la jornada operando con pérdidas frente al dólar, mientras los participantes del mercado asimilan una lectura de inflación en México que se mantiene elevada. \r\nLas cifras de B… [+1609 chars]"
-    },
-    {
-      "Source": {
-        "Id": "la-nacion",
-        "Name": "La Nacion"
-      },
-      "Author": "Agustín Maza",
-      "Title": "El peso es la moneda emergente más golpeada después de Brasil y crece la demanda de cobertura frente al dólar",
-      "Description": "Solo lo superó el real brasileño; la brecha y el riesgo país son los más altos desde las elecciones de 2025; los inversores aceleran sus posiciones en títulos vinculados al tipo de cambio",
-      "Url": "https://www.lanacion.com.ar/economia/el-peso-es-la-moneda-emergente-mas-golpeada-despues-de-brasil-y-crece-la-demanda-de-cobertura-frente-nid23112026/",
-      "UrlToImage": "https://www.lanacion.com.ar/resizer/v2/el-peso-argentino-es-la-segunda-moneda-emergente-LGWBX4Z4GVG7PNTEPSXN7FQYRE.jpg?auth=a98c514ca109f85f7a425f218380ce4ae97c7e1639ad35813d4c5c8a263fb9a8&width=1200&height=675&quality=70&smart=true",
-      "PublishedAt": "2026-11-23T15:48:34Z",
-      "Content": "El peso argentino es la segunda moneda emergente que más perdió su valor en los últimos 30 días, solo detrás del real brasileño.\r\nA casi un año de las presidenciales de 2027, la tensión cambiaria ya … [+4775 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Redacción",
-      "Title": "Peso ‘se sacude’ depreciación con el dólar: Tipo de cambio baja a las 18 unidades este viernes",
-      "Description": "El peso está en una pendiente de depreciación desde septiembre  pasado. Las pérdidas para el peso comenzaron por la perspectiva de que el diferencial de tasas entre México y EU caerá más.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/20/peso-dolar-tipo-de-cambio-precio-hoy-20-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/T62Y4UBK6VBFFK3ENTNOUWHJC4.png?smart=true&auth=418128a50f3d90fe041b9fcabef8bfb6902ecb29d8c4658374c34fa9de84396d&width=1440&height=810",
-      "PublishedAt": "2026-11-20T14:42:56Z",
-      "Content": "Tras cerrar en su peor nivel desde junio de 2025, el peso abre con ganancias ante el dólar en la sesión de este viernes 20 de noviembre. \r\nDe acuerdo con Bloomberg, la apreciación del peso ante el dó… [+412 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Enrique Quintana",
-      "Title": "Un dólar caro pone a prueba a Banxico",
-      "Description": "El miércoles, las minutas de la Reserva Federal le costaron al peso 2.26 por ciento, su peor día desde abril de 2025. Ayer, la minuta del Banco de México dio el empujón que faltaba para cruzar los 19.",
-      "Url": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/11/20/un-dolar-caro-pone-a-prueba-a-banxico/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/BNVQIYHZSRGB3FC7W3RUPR6ZLI.jpg?smart=true&auth=6b97d93c09b5dda0a1080a2a2d0e0e8fbf0e677d9463c2b6095e2623b22ed058&width=1440&height=810",
-      "PublishedAt": "2026-11-20T08:29:47Z",
-      "Content": "El dólar al mayoreo se cotizó ayer por la tarde en 19.08 pesos. No se veía ese nivel desde junio de 2025. \r\nDesde el mínimo de 16.85 que tocó el pasado 4 de septiembre, se ha encarecido 2 pesos con 2… [+4848 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "El Financiero"
-      },
-      "Author": "Redacción",
-      "Title": "Al peso le da la ‘chiripiorca’ por minutas de la Fed: ¿Cuánto pierde ante el dólar?",
-      "Description": "Si la Fed sube su tasa de interés, quedará en su nivel más alto de los últimos 12 meses, lo que presionará a empresas apalancadas con créditos.",
-      "Url": "https://www.elfinanciero.com.mx/mercados/2026/11/18/peso-dolar-tipo-de-cambio-precio-hoy-18-de-noviembre-de-2026/",
-      "UrlToImage": "https://www.elfinanciero.com.mx/resizer/v2/S2ITCXH5XRC4DDQ2T25CTDLR2U.png?smart=true&auth=d532d003b29c2cf0bbfccbee3da1b0b731a08fbe1ef49cda747e5e29894c47a8&width=1440&height=810",
-      "PublishedAt": "2026-11-18T16:26:13Z",
-      "Content": "El peso mexicano cae con fuerza este miércoles 18 de noviembre ante el dólar por las minutas de la última reunión de la Reserva Federal, en la que la institución no hizo cambios a la tasa de interés.… [+1681 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Expansion.com"
-      },
-      "Author": "Violeta N. Quiñonero",
-      "Title": "El euro se debilita frente al dólar y ya pierde más de un 6% anual",
-      "Description": "La divisa europea sufre por la reciente fortaleza del dólar, al calor de la previsión de nuevas subidas de tipos en EEUU. Leer",
-      "Url": "https://www.expansion.com/mercados/divisas/2026/11/17/euro-debilita-frente-dolar-pierde-6-anual.html",
-      "UrlToImage": "https://e00-xlk-ue-expansion.uecdn.es/files/article_main_microformat/uploads/2026/10/15/17768944480307.webp",
-      "PublishedAt": "2026-11-16T23:24:20Z",
-      "Content": "La divisa europea sufre por la reciente fortaleza del dólar, al calor de la previsión de nuevas subidas de tipos en EEUU.El euro sigue debilitándose frente al dólar y ya pierde en el año más de un 6%… [+2922 chars]"
-    },
-    {
-      "Source": {
-        "Id": "la-nacion",
-        "Name": "La Nacion"
-      },
-      "Author": "Ignacio Grimaldi",
-      "Title": "El Banco Central identificó otros US$15 millones en la ruta que investiga el dólar blue",
-      "Description": "Se trata de una agencia de cambio que movió ese dinero en efectivo entre marzo y junio de 2023, según un sumario del BCRA; un informe judicial previo había estimado en US$607 millones el circuito del rulo financiero",
-      "Url": "https://www.lanacion.com.ar/politica/el-banco-central-identifico-otros-us15-millones-en-la-ruta-que-investiga-el-dolar-blue-nid16112026/",
-      "UrlToImage": "https://www.lanacion.com.ar/resizer/v2/la-sede-del-banco-central-detecto-mas-fondos-que-JOHOQL23CVG5DA432T7U6QVR74.jpg?auth=fbe9492a1afbde47f43068b2dac81254581fc6a695821cd9ea9de8dcf45a1203&width=1200&height=800&quality=70&smart=true",
-      "PublishedAt": "2026-11-16T14:29:35Z",
-      "Content": "Durante menos de cuatro meses de 2023, una agencia de cambio domiciliada en el oeste del conurbano bonaerense movió en efectivo más de US$15 millones. No le vendió dólares a ningún ahorrista. Los com… [+5560 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Expansion.com"
-      },
-      "Author": "José María Rodríguez",
-      "Title": "El euro/dólar tiene margen de caída",
-      "Description": "El cruce acumula una caída del 9% desde los altos de enero, en los 1,2083 dólares por cada euro. Leer",
-      "Url": "https://www.expansion.com/mercados/2026/11/16/euro-dolar-margen-caida.html",
-      "UrlToImage": "https://e00-xlk-ue-expansion.uecdn.es/files/article_main_microformat/uploads/2026/11/16/6afac4377a08b.jpeg",
-      "PublishedAt": "2026-11-16T14:16:56Z",
-      "Content": "El cruce acumula una caída del 9% desde los altos de enero, en los 1,2083 dólares por cada euro.A lo largo de los últimos meses hemos hablado en varias ocasiones del importante soporte que el cruce t… [+982 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Nacion.com"
-      },
-      "Author": "Mónica Cerdas Gómez",
-      "Title": "¿Incide el bajo precio del dólar en la desaceleración de las zonas francas? Esto dice el Banco Central",
-      "Description": "El PIB del régimen especial se ubicaría en un 3% en 2026, frente al 12,7% registrado en 2025, según cifras del Banco Central",
-      "Url": "https://www.nacion.com/economia/incide-el-bajo-precio-del-dolar-en-la/NOFG6FE7OZBYROZMGYSMPTINBY/story/",
-      "UrlToImage": "https://www.nacion.com/resizer/v2/3NUVE2YZO5BMRDZNZHEF2UFUUU.jpg?smart=true&auth=1189530abb5184e30c382863bb2cdb129fea82cc47f355078050493c1ab01571&width=1440",
-      "PublishedAt": "2026-11-15T09:00:00Z",
-      "Content": "Expertos y organizaciones empresariales tienen varios años de advertir sobre el efecto adverso que tiene el bajo precio del dólar en la competitividad de las empresas de zonas francas en Costa Rica. … [+9348 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Nacion.com"
-      },
-      "Author": "Luis Enrique Brenes",
-      "Title": "Tipo de cambio del dólar alcanza nuevo mínimo en Monex y se acerca a ¢445",
-      "Description": "El valor mínimo anterior en el precio del dólar se había registrado casi dos meses atrás, el jueves 17 de setiembre",
-      "Url": "https://www.nacion.com/economia/tipo-de-cambio-del-dolar-alcanza-nuevo-minimo-en/PVZDWM7KSNGQJEGZTUXVARWTSU/story/",
-      "UrlToImage": "https://www.nacion.com/resizer/v2/W46TIM7BZBCN7HOK6EHXVQVXNY.jpg?smart=true&auth=d82e72c2acc3a472ea29f693c1b8240a2a1d47732f0fb94b3bb72d031c02c0e1&width=1440",
-      "PublishedAt": "2026-11-13T19:44:33Z",
-      "Content": "El tipo de cambio del dólar respecto al colón alcanzó un nuevo mínimo histórico este viernes 13 de noviembre en el Mercado de Monedas Extranjeras (Monex). Su cotización se acerca a los ¢445. \r\nEl pre… [+1487 chars]"
     }
   ]
 }

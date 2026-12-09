@@ -1,8 +1,99 @@
 {
   "Status": 0,
   "Error": null,
-  "TotalResults": 17,
+  "TotalResults": 21,
   "Articles": [
+    {
+      "Source": {
+        "Id": "google-news",
+        "Name": "Google News"
+      },
+      "Author": null,
+      "Title": "BI Governor on Exchange Rate of IDR 18,400 per US Dollar: Prabowo Believes Fundamentals are Strong - Kompas.com",
+      "Description": "BI Governor on Exchange Rate of IDR 18,400 per US Dollar: Prabowo Believes Fundamentals are Strong  Kompas.com",
+      "Url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ0ZVbXVMODZiZmdxU2kxaldnRTJHeEM2UEJ3alBZeGVEQzdVZHdLSnN6emRYakJKSVlRUERXdEI5WG41Nk9mZTZtQ0JSVGNxTUgzQ1pKRm5sVEg3R0wyVVFmQkJOOV9VdmlFZ0RCUUd0TU1hYUZsUVotRVdRTEY3Z2xnVXZYa2IxaGdybDU1czN6Q0dKeHFad1V4YmlVZVJROFVLMzFUWEViZ2JLVy1fcjVBcVoyY3E5X0U4cQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAhMFK7N4CIHuFaa1jSPRUBVl_5BDydfN5qCNpS76HfqyqGIzUL3yd3HPVcf3HyZbDFcKZLJUweavT_zuapaDgA1G2o1SDW",
+      "UrlToImage": null,
+      "PublishedAt": "2026-12-08T11:38:44Z",
+      "Content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "Source": {
+        "Id": "business-insider",
+        "Name": "Business Insider"
+      },
+      "Author": "Ashley Archambault",
+      "Title": "I started grocery shopping at Dollar Tree to save money. Now, I swear by these 10 items I've found for under $1.50.",
+      "Description": "Grocery shopping at Dollar Tree has offered great value and helped me save money on frozen vegetables, pantry staples, and snacks for my son.",
+      "Url": "https://www.businessinsider.com/best-groceries-to-buy-dollar-tree-saving-money-staples-2026-12",
+      "UrlToImage": "https://i.insider.com/6b16e787d21ca442db6d0f46?width=1200&format=jpeg",
+      "PublishedAt": "2026-12-07T17:16:07Z",
+      "Content": "I've saved a ton of money by grocery shopping at Dollar Tree.Ashley Archambault\r\n<ul><li>I was surprised to find that Dollar Tree has a great food section, with many quality items under $2.</li><li>N… [+5390 chars]"
+    },
+    {
+      "Source": {
+        "Id": "the-times-of-india",
+        "Name": "The Times of India"
+      },
+      "Author": "Shivanghi Payal",
+      "Title": "Union Bank, IDFC First eye cheaper dollar funding as RBI hedging facility nears expiry",
+      "Description": "Union Bank of India and IDFC First Bank are preparing to capitalize on lower borrowing costs in the US dollar bond market. Both banks plan to issue different types of debt as the Reserve Bank of India's discounted hedging facility ends on December 31. Union B…",
+      "Url": "https://timesofindia.indiatimes.com/business/india-business/union-bank-idfc-first-eye-cheaper-dollar-funding-as-rbi-hedging-facility-nears-expiry/articleshow/136514202.cms",
+      "UrlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136514575/136514575.jpg",
+      "PublishedAt": "2026-12-07T04:17:30Z",
+      "Content": "NEW DELHI: With the Reserve Bank of India's discounted hedging facility set to close on December 31, Union Bank of India and IDFC First Bank are looking to enter the US dollar bond market next month … [+1836 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "BusinessLine"
+      },
+      "Author": "Reuters",
+      "Title": "Union Bank, IDFC First Bank eye dollar debt before RBI hedging window shuts, bankers say",
+      "Description": "State-run Union Bank of India and private lender IDFC First Bank are looking to raise funds through\ndollar bonds, and ‌while Union Bank may opt for a 3-year or 5-year issue, the private ‌lender is looking for a perpetual debt sale",
+      "Url": "https://www.thehindubusinessline.com/money-and-banking/union-bank-idfc-first-bank-eye-dollar-debt-before-rbi-hedging-window-shuts-bankers-say/article71785677.ece",
+      "UrlToImage": "https://bl-i.thgim.com/public/incoming/2ekof6/article71785730.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000109A.jpg",
+      "PublishedAt": "2026-12-07T04:13:05Z",
+      "Content": "MUMBAI Two lenders plan to sell US dollar-denominated bonds in December ​to take advantage of a discounted central bank hedging ‌facility that cuts their borrowing costs before it ​expires, two merch… [+1597 chars]"
+    },
+    {
+      "Source": {
+        "Id": "fox-news",
+        "Name": "Fox News"
+      },
+      "Author": "Jeffrey Petz",
+      "Title": "Billion Dollar Memories Money Can’t Buy: A Personal Farewell to Warren Buffett",
+      "Description": "This Saturday on Everyone Talks to Liz, we are doing something a little different as Liz changes seats and becomes the guest, her producer Bailey Rabinowitz becomes the interviewer, and Liz shares personal stories she has of the one-of-a-kind, business vision…",
+      "Url": "https://radio.foxnews.com/2026/12/05/billion-dollar-memories-money-cant-buy-a-personal-farewell-to-warren-buffett/",
+      "UrlToImage": "https://static-radio.foxnews.com/radio.foxnews.com/content/uploads/2019/09/FEATURED_IMAGE_EVERYONE_TALKS_TO_LIZ.jpg",
+      "PublishedAt": "2026-12-05T10:49:03Z",
+      "Content": "This Saturday on Everyone Talks to Liz, we are doing something a little different as Liz changes seats and becomes the guest, her producer Bailey Rabinowitz becomes the interviewer, and Liz shares pe… [+473 chars]"
+    },
+    {
+      "Source": {
+        "Id": "breitbart-news",
+        "Name": "Breitbart News"
+      },
+      "Author": "Warner Todd Huston",
+      "Title": "Seven Busted in Million-Dollar Illegal Drug and Money Laundering Scheme in New Jersey",
+      "Description": "Federal, state, and local law enforcement agencies descended on seven businesses and multiple residences across New Jersey.\nThe post Seven Busted in Million-Dollar Illegal Drug and Money Laundering Scheme in New Jersey appeared first on Breitbart.",
+      "Url": "https://www.breitbart.com/immigration/2026/12/03/seven-busted-in-million-dollar-illegal-drug-and-money-laundering-scheme-in-new-jersey/",
+      "UrlToImage": "https://media.breitbart.com/media/2026/12/mackenzie-marco-640x335.jpg",
+      "PublishedAt": "2026-12-03T19:30:15Z",
+      "Content": "Federal, state, and local law enforcement agencies descended on seven businesses and multiple residences across New Jersey this week after a year-long investigation into money laundering and illegal … [+1309 chars]"
+    },
+    {
+      "Source": {
+        "Id": "buzzfeed",
+        "Name": "Buzzfeed"
+      },
+      "Author": "Sara De Ledesma",
+      "Title": "\"You're Paying Top Dollar For Peasant Food\": Chefs And Servers Are Revealing The Dishes They'd NEVER Spend Their Own Money On, And I'm Suddenly Questioning Every Meal I've Ever Ordered",
+      "Description": "I'm rethinking all my menu choices now.View Entire Post ›",
+      "Url": "https://www.buzzfeed.com/trendyghost618/fancy-menu-items-cheap-to-make",
+      "UrlToImage": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/22/thumb/8Rtgb6s8u.jpg?crop=1245:830;3,0&resize=1250:830&resize=1200:*",
+      "PublishedAt": "2026-12-03T01:31:02Z",
+      "Content": "GUmbagrad\r\n\"A culinary teacher of mine told us about the power of 'up-naming' dishes. His example was crème brûlée French toast. \r\nCrème brûlée and French toast share the same ingredients, except for… [+185 chars]"
+    },
     {
       "Source": {
         "Id": null,
@@ -184,45 +275,6 @@
       "UrlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M70HRDZHPXXKF87Y3Z5B9631/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.png",
       "PublishedAt": "2026-11-09T17:48:35Z",
       "Content": "PNC Bank, the eighth-largest US bank by assets, launched a limited pilot enabling eligible corporate and institutional clients to receive USDC payments through Coinbase.\r\nThe pilot accepts USDC, a US… [+1415 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Hoover.org"
-      },
-      "Author": "November 4, 2026",
-      "Title": "Money and Power: Historical Lessons for Stablecoins and U.S Dollar Dominance",
-      "Description": null,
-      "Url": "https://www.hoover.org/events/money-and-power-historical-lessons-stablecoins-and-us-dollar-dominance",
-      "UrlToImage": "https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/facebook/public/2025-09/stablecoins%20iStock-2197822022.jpg?h=b90cbb82&itok=FViv8cTK",
-      "PublishedAt": "2026-11-04T00:00:00Z",
-      "Content": "SUMMARY\r\nThis paper uses the history of private money to assess the conditions under which stablecoins could  function safely at scale and what their growth may imply for U.S. monetary power. Histori… [+1495 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Yahoo Entertainment"
-      },
-      "Author": "Shlomo Sprung",
-      "Title": "The million-dollar bull business: Forget the cowboys, the bulls are making big money, too",
-      "Description": "From six-figure prize money to lucrative breeding deals, elite bucking bulls have become the stars of a booming, multimillion-dollar business.",
-      "Url": "https://sports.yahoo.com/sports-business/article/the-million-dollar-bull-business-forget-the-cowboys-the-bulls-are-making-big-money-too-172101143.html",
-      "UrlToImage": "https://s.yimg.com/lo/mysterio/api/5a9dbf61acbc7d09b33f9c4148256fa661b0e88afc1d5e0da8f8f3c3694e501f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F80a09112-f65b-4d4f-aabf-3f5294e0db75",
-      "PublishedAt": "2026-11-03T17:21:01Z",
-      "Content": "Eight seconds.\r\nEight seconds is all it takes to determine whether a week of preparation will lead to victory, glory, money and fame or if it leads to your ass getting thrown to the ground, kicking u… [+11300 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "newsBTC"
-      },
-      "Author": "NewsBTC Editorial Team",
-      "Title": "SAT Japan Adds USDT and USDC Payments With Dollar Settlement Through Triple-A",
-      "Description": "SAT Japan’s Triple-A partnership lets eligible overseas vehicle buyers pay in stablecoins while the exporter receives US dollars.",
-      "Url": "https://www.newsbtc.com/news/sat-japan-adds-usdt-and-usdc-payments-with-dollar-settlement-through-triple-a/",
-      "UrlToImage": "https://www.newsbtc.com/wp-content/uploads/2024/05/cropped-favicon-2.png",
-      "PublishedAt": "2026-11-03T02:00:00Z",
-      "Content": "TL;DR\r\n<ul><li>The vehicle-export payment partnership was announced October 29.</li><li>Eligible buyers can use USDT or USDC among supported methods.</li><li>Triple-A handles conversion and settlemen… [+3767 chars]"
     }
   ]
 }
