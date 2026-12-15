@@ -1,8 +1,86 @@
 {
   "Status": 0,
   "Error": null,
-  "TotalResults": 21,
+  "TotalResults": 24,
   "Articles": [
+    {
+      "Source": {
+        "Id": null,
+        "Name": "CNBC"
+      },
+      "Author": "Reuters",
+      "Title": "Dollar edges higher as traders await slew of key central bank decisions",
+      "Description": "The dollar traded around a 21-month high on Monday, keeping its peers on the back foot even as the spotlight shifted from the ​US Federal Reserve to a slew ​of other central bank policy ​decisions this week.",
+      "Url": "https://www.cnbc.com/2026/12/14/dollar-federal-reserve-euro-price-today.html",
+      "UrlToImage": "https://image.cnbcfm.com/api/v1/image/108292456-1776344977502-gettyimages-2271011685-baglietto-notitle260415_npuld.jpeg?v=1797211462&w=1200&h=675",
+      "PublishedAt": "2026-12-14T05:07:22Z",
+      "Content": "The dollar traded around a 21-month high on Monday, keeping its peers on the back foot even as the spotlight shifted from the US Federal Reserve to a slew of other central bank policy decisions this … [+2592 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Economictimes.com"
+      },
+      "Author": "Reuters",
+      "Title": "Dollar firms as traders await slew of key central bank decisions",
+      "Description": "The dollar held close to a 21-month peak as markets braced for key central-bank decisions. Strong US activity, firm labour conditions, inflation concerns, safe-haven buying and technology investment supported the currency. The euro and pound slipped, while th…",
+      "Url": "https://m.economictimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms",
+      "UrlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-175634,resizemode-75,msid-136713597/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions.jpg",
+      "PublishedAt": "2026-12-14T02:11:17Z",
+      "Content": "The dollar held near a 21-month high on Monday, keeping its peers on the back foot even as the spotlight shifted from the US Federal Reserve to a slew of other central bank policy decisions this week… [+2641 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "Free Malaysia Today"
+      },
+      "Author": "Reuters",
+      "Title": "Dollar firms as traders await slew of key central bank decisions",
+      "Description": "Currencies were largely rangebound as investors awaited key policy reviews by the European Central Bank, Bank of England and Bank of Japan.",
+      "Url": "https://www.freemalaysiatoday.com/category/business/2026/12/14/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions",
+      "UrlToImage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/12/5f23bb5f-f132-4d3b-8e32-f8ea03c01a70-US-dollar-EPA.jpg",
+      "PublishedAt": "2026-12-14T01:42:33Z",
+      "Content": "The dollar held most of last week's 0.5% gains, its seventh consecutive weekly rise, trading at 105.49 against a basket of six currencies. (EPA Images pic)\nSINGAPORE: The dollar held near a 21-month … [+2805 chars]"
+    },
+    {
+      "Source": {
+        "Id": null,
+        "Name": "New Zealand Herald"
+      },
+      "Author": "Jenée Tibshraeny",
+      "Title": "Weak NZ dollar inflation impact will take 6 to 9 months to flow through, Reserve Bank says",
+      "Description": "The Reserve Bank expects a weak dollar to affect prices partially and gradually.",
+      "Url": "https://www.nzherald.co.nz/business/markets/currency/weak-nz-dollar-inflation-impact-will-take-6-to-9-months-to-flow-through-reserve-bank-says/premium/FLE4N5TX7JB7BABVMVPLUMKLSQ/",
+      "UrlToImage": "https://www.nzherald.co.nz/resizer/v2/WCHV3NBOMBCKLIOJZOJZ3VPJJI.jpg?auth=a7bef5133b48ebeee7db741c0d2eec30da6413150ea4c8ae6b10a4968d90df2a",
+      "PublishedAt": "2026-12-14T00:00:00Z",
+      "Content": "She noted importers dont buy goods at a spot rate, rather, they buy ahead of time and they also hedge against exchange-rate risk.\r\nHence, the impact of a weak currency is gradual, unlike the impact o… [+3386 chars]"
+    },
+    {
+      "Source": {
+        "Id": "google-news",
+        "Name": "Google News"
+      },
+      "Author": null,
+      "Title": "AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says - Bloomberg.com",
+      "Description": "AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says  Bloomberg.com",
+      "Url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxOVW9MaW1BRnNHRGFhdDRqeTZDckZUYnRDT2trQmZldTZ5R19ZZFNKWW43VTdUWldybGprcmxxYjBxYWtQYmcwMzdQdDJPSGhWZGo4WGJWc08tTzBMeEVhcG5hMXhITWo1T0czMTUxd3BXYk1CSmxkYUFYdVduU2REX2hiR3V1VmF1bE5SUTZ1QXF6NEN0eWd3UEQxSFJCNDh4VXpNbEE4STdNSTlCS3kyNmYxNA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD3ocW3BfKorR8Q2JEAj17LCPId69gLhuoVIlYbjHoI-KsQtUQqqPOa8Xah1_VgGySEedtjkecRBNpejt_NjieUKATm7nnQ",
+      "UrlToImage": null,
+      "PublishedAt": "2026-12-10T18:47:45Z",
+      "Content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    },
+    {
+      "Source": {
+        "Id": "the-times-of-india",
+        "Name": "The Times of India"
+      },
+      "Author": "TOI City Desk",
+      "Title": "Kota man asks bank to transfer Rs 4L to nephew in Canada at Rs 60.51 per dollar, but technical glitch delays remittance, pushes rate to Rs 61.51; consumer panel orders Rs 6,500 refund and Rs 30,000 compensation",
+      "Description": "A retired man from Kota initiated a money transfer to Canada and received an exchange rate of Rs 60.51. However, the bank experienced a delay due to a technical glitch, causing him to lose money. By the time the transfer was processed, the rate had risen to R…",
+      "Url": "https://timesofindia.indiatimes.com/city/jaipur/kota-man-asks-bank-to-transfer-rs-4l-to-nephew-in-canada-at-rs-60-51-per-dollar-but-technical-glitch-delays-remittance-pushes-rate-to-rs-61-51-consumer-panel-orders-rs-6500-refund-and-rs-30000-compensation/articleshow/136577445.cms",
+      "UrlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136577496/136577496.jpg",
+      "PublishedAt": "2026-12-09T02:07:08Z",
+      "Content": "KOTA: A promised money transfer to Canada turned into a costly wait for a 62-year-old retired man from Kota. He had approached his bank to send Rs 4 lakh to his nephew and completed the required pape… [+3087 chars]"
+    },
     {
       "Source": {
         "Id": "google-news",
@@ -236,45 +314,6 @@
       "UrlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/19102640/library-anthropic-s-ipo-hits-nasdaq-as-investors-question-the-tr-800x450.jpg",
       "PublishedAt": "2026-11-19T15:26:50Z",
       "Content": "The Claude maker priced above its range, but cheaper rivals like DeepSeek and a rich valuation have some big investors urging cautionAnthropic is about to find out what public markets think a frontie… [+2633 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "YouTube"
-      },
-      "Author": null,
-      "Title": "Betway Casino Online Affiliate Sign Up | Affiliation Casino | Money | Dollar | Marketing Programs",
-      "Description": "Betway Casino Online Affiliate Sign Up | Affiliation Casino | Money | Dollar | Marketing Programsyoutube.com",
-      "Url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dg7_X2dl1xPI",
-      "UrlToImage": null,
-      "PublishedAt": "2026-11-13T17:08:43Z",
-      "Content": "Your browser isnt supported anymore. Update it to get the best YouTube experience and our latest features. Learn more\r\nRemind me later"
-    },
-    {
-      "Source": {
-        "Id": "the-times-of-india",
-        "Name": "The Times of India"
-      },
-      "Author": "TOI World Desk",
-      "Title": "Sting says his six children will not inherit his multimillion-dollar fortune; explains why he believes giving them too much money would be harmful",
-      "Description": "British musician Sting has reiterated that his six children will not inherit a substantial fortune from him, arguing that giving them too much money could",
-      "Url": "https://timesofindia.indiatimes.com/world/uk/sting-says-his-six-children-will-not-inherit-his-multimillion-dollar-fortune-explains-why-he-believes-giving-them-too-much-money-would-be-harmful/articleshow/135707667.cms",
-      "UrlToImage": "https://static.toiimg.com/thumb/msid-135707838,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "PublishedAt": "2026-11-10T10:30:26Z",
-      "Content": "<ul><li>News</li>\r\n<li>World News</li>\r\n<li>UK News</li>\r\n<li>Sting says his six children will not inherit his multimillion-dollar fortune; explains why he believes giving them too much money would b… [+2202 chars]"
-    },
-    {
-      "Source": {
-        "Id": null,
-        "Name": "Cointelegraph"
-      },
-      "Author": "Cointelegraph by Nate Kostar",
-      "Title": "PNC Bank tests turning USDC payments into dollar deposits",
-      "Description": "PNC Bank expands its Coinbase partnership with a USDC payment service on Ethereum, following its launch of Bitcoin trading for private banking clients.",
-      "Url": "https://cointelegraph.com/news/pnc-bank-launches-usdc-payment-pilot-coinbase",
-      "UrlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M70HRDZHPXXKF87Y3Z5B9631/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.png",
-      "PublishedAt": "2026-11-09T17:48:35Z",
-      "Content": "PNC Bank, the eighth-largest US bank by assets, launched a limited pilot enabling eligible corporate and institutional clients to receive USDC payments through Coinbase.\r\nThe pilot accepts USDC, a US… [+1415 chars]"
     }
   ]
 }
